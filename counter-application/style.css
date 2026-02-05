@@ -1,0 +1,42 @@
+.counter h1 {
+    color: rgb(110, 141, 143);
+}
+
+.counter h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    background-color: rgb(151, 152, 152);
+}
+
+#time {
+    color: rgb(159, 107, 107);
+    font-size: 20pt;
+    display: flex;
+    justify-content: end;
+}
+
+.counter {
+    border: 2px solid rgb(171, 86, 86);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.buttons button {
+    padding: 10px 30px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15pt;
+}
